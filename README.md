@@ -1,0 +1,1 @@
+# Office one-liner entry
